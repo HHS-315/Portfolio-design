@@ -227,7 +227,7 @@
     "yakbongji": { d: "assets/video/yakbongji-hero.mp4", m: "assets/video/yakbongji-hero_9x16.mp4" },
     "stac": { d: "assets/video/stac-hero.mp4", m: "assets/video/stac-hero_9x16.mp4" },
     "company-renewal": "assets/video/company_hero.mp4",
-    "maritime": "assets/video/marine_hero.mp4"
+    "maritime": "assets/video/marine_hero_2.mp4"
   };
   var mqVideoMobile = matchMedia("(max-width:820px)");   // same "mobile" breakpoint the subpage CSS uses
   function videoSrc(key) {
